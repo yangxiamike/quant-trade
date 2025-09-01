@@ -1,0 +1,18 @@
+# Project specific data files
+data/stocks/*.db
+data/stocks/*.db-journal
+
+# Logs
+logs/*.log
+*.log
+
+# Test coverage
+.coverage
+htmlcov/
+
+# Environment variables
+.env
+
+# Cache files
+__pycache__/
+*.py[cod]

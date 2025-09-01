@@ -1,0 +1,26 @@
+# Project specific data files
+**/data/**
+!**/data/.gitkeep
+
+# Logs
+**/logs/
+*.log
+
+# Test coverage
+**/.coverage
+**/htmlcov/
+
+# Environment variables
+**/.env
+
+# Cache files
+**/__pycache__/
+*.py[cod]
+
+# IDE
+.vscode/
+.idea/
+
+# Virtual Environment
+venv/
+env/
